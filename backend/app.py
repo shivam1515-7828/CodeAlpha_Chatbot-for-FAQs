@@ -22,9 +22,12 @@ app.add_middleware(
 
 # Initial sample database of FAQs
 faq_data = [
-    {"question": "What is AI?", "answer": "AI stands for Artificial Intelligence."},
-    {"question": "What is Python?", "answer": "Python is a programming language."},
-    {"question": "What is Machine Learning?", "answer": "Machine Learning is a subset of AI."}
+    {"question": "What is AI?", "answer": "AI, or Artificial Intelligence, is the simulation of human intelligence by software-coded heuristics. Nowadays this code is prevalent in everything from cloud-based, enterprise applications to consumer apps and even embedded firmware."},
+    {"question": "What is Machine Learning?", "answer": "Machine learning is a subset of artificial intelligence that focuses on building systems that learn—or improve performance—based on the data they consume."},
+    {"question": "What is Python?", "answer": "Python is a high-level, interpreted programming language with dynamic semantics. Its high-level built in data structures, combined with dynamic typing and dynamic binding, make it very attractive for Rapid Application Development."},
+    {"question": "What is Deep Learning?", "answer": "Deep learning is a machine learning technique that teaches computers to do what comes naturally to humans: learn by example. It is a key technology behind driverless cars, enabling them to recognize a stop sign, or to distinguish a pedestrian from a lamppost."},
+    {"question": "Who created you? (Tell me about yourself)", "answer": "I was created as part of an AI internship submission to help answer your frequently asked questions."},
+    {"question": "How do you work? (What do you do?)", "answer": "I use Natural Language Processing techniques, specifically TF-IDF vectorization and cosine similarity, to find the closest matching answer to your question."}
 ]
 
 # State variables for the TF-IDF components
